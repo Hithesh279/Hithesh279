@@ -49,7 +49,7 @@ I build **practical, end-to-end AI systems** designed to run outside notebooks �
 <!-- METRICS:START -->
 | Contributions (1Y) | Activity (Dec 2026) | Public Repositories | Live Shipped |
 |:---:|:---:|:---:|:---:|
-| **85** | **35** | **14** | **2 + `.exe`** |
+| **86** | **36** | **14** | **2 + `.exe`** |
 | `streak 1d · best 2d` | `commits & pushes` | `13 code · 1 profile` | `Cloudflare · Vercel · Win` |
 
 | Language | Share Bar | Share | Code Volume |
