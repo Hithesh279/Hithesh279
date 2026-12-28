@@ -1,4 +1,4 @@
-name: Update Profile Metrics
+name: Update Profile Analytics
 
 on:
   schedule:
@@ -9,15 +9,15 @@ on:
     branches:
       - main
     paths-ignore:
-      - "assets/metrics-grid.svg"
+      - "assets/analytics-*.svg"
       - "README.md"
 
 permissions:
   contents: write
 
 jobs:
-  metrics:
-    name: Refresh Live README Metrics & Card SVG
+  analytics:
+    name: Refresh Warm-Cream Analytics SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -29,19 +29,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Markdown metrics & metrics-grid.svg
+      - name: Generate analytics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_stats.py --username "${{ github.repository_owner }}" --out-dir assets --readme README.md
+        run: python scripts/generate_stats.py --username "${{ github.repository_owner }}" --out-dir assets
 
-      - name: Commit updated metrics
+      - name: Commit updated analytics SVGs
         run: |
-          if git diff --quiet assets/metrics-grid.svg README.md; then
-            echo "No changes to metrics."
+          if git diff --quiet assets/analytics-*.svg; then
+            echo "No changes to analytics SVGs."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/metrics-grid.svg README.md
-          git commit -m "chore: refresh live profile metrics [skip ci]"
+          git add assets/analytics-overview.svg assets/analytics-languages.svg assets/analytics-repos.svg
+          git commit -m "chore: refresh analytics SVGs [skip ci]"
           git push
