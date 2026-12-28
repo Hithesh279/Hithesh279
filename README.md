@@ -17,7 +17,7 @@
 
 ## `01` — About Me
 
-Hey! I'm **Hithesh Medasani**, a final-year Computer Science student specializing in Artificial Intelligence and Machine Learning at VIT-AP University.
+Hey! I'm **Hithesh Medasani**, a final-year Computer Science student specializing in Artificial Intelligence and Machine Learning at VIT University.
 
 I'm passionate about exploring emerging AI technologies, experimenting with models, and building practical applications that solve real-world problems.
 
