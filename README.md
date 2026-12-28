@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="./assets/brand-mark.svg" width="32" align="absmiddle" alt="HM"/>&nbsp; <code>$ whoami</code> &nbsp;→&nbsp; Hithesh Medasani</h1>
+<h1><img src="./assets/brand-mark.svg" width="32" align="absmiddle" alt="HM"/>&nbsp; Hithesh Medasani</h1>
 
 <p>
   <strong>B.Tech CS @ VIT University · AI/ML, Data Science &amp; Software Engineering · Class of 2027</strong>
