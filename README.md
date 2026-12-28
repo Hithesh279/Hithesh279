@@ -1,137 +1,191 @@
-<!-- FUTURISTIC AI ENGINEER PROFILE -->
+<!-- HITHESH MEDASANI — WARM EDITORIAL PROFILE -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A5ACD,100:00D4FF&height=220&section=header&text=HITHESH%20MEDASANI&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20PYTHON%20DEVELOPER%20%7C%20BUILDER&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
+<img alt="Hithesh Medasani — AI/ML Engineer, VIT University, Shipped Repositories and Latest Builds" src="./assets/hero-card.svg" width="100%"/>
 
-<a href="https://github.com/Hithesh279">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+Agentic+AI;Turning+Ideas+Into+Real+Projects;Always+Learning.+Always+Building."/>
-</a>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hithesh279-181717?style=for-the-badge&logo=github)](https://github.com/Hithesh279)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hitheshmedasani@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Hithesh279-1A1714?style=flat-square&logo=github&logoColor=FFF8EE)](https://github.com/Hithesh279)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hitheshmedasani-2F75C4?style=flat-square&logo=linkedin&logoColor=FFF8EE)](https://www.linkedin.com/in/hitheshmedasani)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Hithesh2795-D99326?style=flat-square&logo=leetcode&logoColor=1A1714)](https://leetcode.com/u/Hithesh2795)
+[![Email](https://img.shields.io/badge/Email-hitheshmedasani27%40gmail.com-DE6236?style=flat-square&logo=gmail&logoColor=FFF8EE)](mailto:hitheshmedasani27@gmail.com)
+[![NeuralSQL Demo](https://img.shields.io/badge/Live_Demo-NeuralSQL-2E7D5B?style=flat-square&logo=cloudflare&logoColor=FFF8EE)](https://neuralsql.hitheshmedasani27.workers.dev)
+[![PixelCraft Demo](https://img.shields.io/badge/Live_Demo-PixelCraft-6F52B8?style=flat-square&logo=vercel&logoColor=FFF8EE)](https://pixel-craft-wallpaper-studio.vercel.app/)
+<!-- Uncomment when ready:
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1A1714?style=flat-square)](https://YOUR_PORTFOLIO_URL)
+-->
 
 </div>
 
----
-
-## `01` — About Me
-
-Hey! I'm **Hithesh Medasani**, a final-year Computer Science student specializing in Artificial Intelligence and Machine Learning at VIT University.
-
-I'm passionate about exploring emerging AI technologies, experimenting with models, and building practical applications that solve real-world problems.
-
-- 🔭 Building AI-powered applications and intelligent automation systems.
-- 🧠 Exploring Generative AI, LLMs, RAG and Agentic AI.
-- 💻 Interested in Python development, Machine Learning and Deep Learning.
-- 🚀 Love experimenting with new technologies and turning ideas into projects.
-- 🎯 Focused on growing as an AI Engineer.
-
-## `02` — Tech Stack
+<br/>
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" />
-
-### AI / Machine Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
-
-### Backend, Database & Tools
-
-<img src="https://skillicons.dev/icons?i=fastapi,mysql,mongodb,firebase,docker,aws,git,github,vscode" />
+<img alt="Key metrics — 1Y contributions, December commits, repositories, shipped apps, and code language breakdown" src="./assets/metrics-grid.svg" width="100%"/>
 
 </div>
 
-**Areas of Interest**
-
-`Machine Learning` `Deep Learning` `NLP` `Computer Vision` `Generative AI` `LLMs` `RAG` `AI Agents` `Automation` `Reinforcement Learning`
-
-## `03` — Featured Projects
-
-### 🧠 NeuralSQL
-**Natural Language to SQL Intelligence**
-
-An AI-powered system that translates natural-language business questions into SQL queries, with an emphasis on safe query execution.
-
-`Python` `LLMs` `SQL` `AI`
-
-[Repository →](https://github.com/Hithesh279/NeuralSQL)
-
-### 🚗 GuardianDrive AI
-**AI-Powered Driver Monitoring System**
-
-A computer vision application designed to detect driver drowsiness, distraction and phone usage using real-time visual analysis.
-
-`Python` `OpenCV` `MediaPipe` `YOLOv8` `FastAPI`
-
-[Repository →](https://github.com/Hithesh279/AI-Driver-Monitoring-System)
-
-### 🛍️ E-Commerce Customer Intelligence
-**Customer Analytics & Personalization**
-
-An intelligent platform combining customer review analysis, aspect-based sentiment analysis and personalized recommendations.
-
-`Python` `NLP` `Machine Learning` `Recommendation Systems`
-
-[Repository →](https://github.com/Hithesh279/E-commerce-Customer-Intelligence-Personalization-Platform)
-
-### ♟️ CheckMate-RL
-**Reinforcement Learning Chess Agents**
-
-A chess application featuring reinforcement learning agents using DDQN and PPO with LSTM.
-
-`Python` `PyTorch` `Reinforcement Learning`
-
-[Repository →](https://github.com/Hithesh279/CheckMate-RL)
-
-### 📄 SmartResume Screener
-**AI-Powered Resume Screening**
-
-A project focused on automating resume screening and candidate evaluation.
-
-`JavaScript` `AI` `Automation`
-
-[Repository →](https://github.com/Hithesh279/SmartResume-Screener)
-
-### 🎨 PixelCraft Wallpaper Studio
-**Creative Wallpaper Application**
-
-A wallpaper creation and customization project.
-
-`Python` `Image Processing`
-
-[Repository →](https://github.com/Hithesh279/PixelCraft-Wallpaper-Studio)
-
-### Explore More Projects
-
-[SmartTone Voice Translator](https://github.com/Hithesh279/SmartTone-VoiceTranslator) · [Oxygen Browser](https://github.com/Hithesh279/Oxygen-Browser) · [NexRate](https://github.com/Hithesh279/NexRate--Currency-Converter) · [Customer Churn Prediction](https://github.com/Hithesh279/customer-churn-prediction) · [Mental Health Prediction](https://github.com/Hithesh279/Mental-Health-Prediction) · [Product Analytics & A/B Testing](https://github.com/Hithesh279/product-analytics-ab-testing) · [Sentiment Analyser](https://github.com/Hithesh279/Sentiment-analyser)
-
-## `04` — GitHub Analytics
+<br/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hithesh279&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7B68EE&text_color=FFFFFF" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hithesh279&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hithesh279&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=7B68EE&currStreakLabel=00D4FF" />
+<img alt="Build timeline from July 2025 to December 2026" src="./assets/timeline-card.svg" width="100%"/>
 
 </div>
 
-## `05` — Let's Connect
+<br/>
 
-I'm always interested in exploring new technologies, collaborating on interesting projects and connecting with people passionate about AI.
+## Featured Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/NeuralSQL"><img src="./assets/project-neuralsql.svg" width="100%" alt="NeuralSQL v2.0 — Dual-Brain and Edge Text-to-SQL Engine"/></a>
+      <p align="center">
+        <a href="https://neuralsql.hitheshmedasani27.workers.dev"><img src="https://img.shields.io/badge/Live_Demo-2F75C4?style=flat-square&logo=cloudflare&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/Hithesh279/NeuralSQL"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/AI-Driver-Monitoring-System"><img src="./assets/project-guardiandrive.svg" width="100%" alt="GuardianDrive AI — Real-Time CPU Driver Safety Co-Pilot"/></a>
+      <p align="center">
+        <a href="https://github.com/Hithesh279/AI-Driver-Monitoring-System"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/E-commerce-Customer-Intelligence-Personalization-Platform"><img src="./assets/project-ecommerce.svg" width="100%" alt="E-Commerce Customer Intelligence — NLP, ABSA and Personalization"/></a>
+      <p align="center">
+        <a href="https://github.com/Hithesh279/E-commerce-Customer-Intelligence-Personalization-Platform"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/CheckMate-RL"><img src="./assets/project-checkmate.svg" width="100%" alt="CheckMate-RL — Dual-Agent Self-Play Chess Arena"/></a>
+      <p align="center">
+        <a href="https://github.com/Hithesh279/CheckMate-RL"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/SmartResume-Screener"><img src="./assets/project-resumeiq.svg" width="100%" alt="ResumeIQ — Multi-Provider LLM Candidate Evaluator"/></a>
+      <p align="center">
+        <a href="https://github.com/Hithesh279/SmartResume-Screener"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hithesh279/PixelCraft-Wallpaper-Studio"><img src="./assets/project-pixelcraft.svg" width="100%" alt="PixelCraft Studio — Procedural 4K Wallpapers and Desktop App"/></a>
+      <p align="center">
+        <a href="https://pixel-craft-wallpaper-studio.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-D99326?style=flat-square&logo=vercel&logoColor=1A1714" alt="Live Demo"/></a>
+        <a href="https://github.com/Hithesh279/PixelCraft-Wallpaper-Studio/releases"><img src="https://img.shields.io/badge/Windows_.exe-2E7D5B?style=flat-square&logo=windows&logoColor=white" alt="Windows .exe"/></a>
+        <a href="https://github.com/Hithesh279/PixelCraft-Wallpaper-Studio"><img src="https://img.shields.io/badge/Source-1A1714?style=flat-square&logo=github&logoColor=white" alt="Source"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+**More repositories:**
+[SmartTone Voice Translator](https://github.com/Hithesh279/SmartTone-VoiceTranslator) *(5-dialect STT/TTS + Gemini)* ·
+[Oxygen Browser](https://github.com/Hithesh279/Oxygen-Browser) *(JavaFX)* ·
+[NexRate](https://github.com/Hithesh279/NexRate--Currency-Converter) *(170+ currencies)* ·
+[Customer Churn Prediction](https://github.com/Hithesh279/customer-churn-prediction) ·
+[Mental Health Prediction](https://github.com/Hithesh279/Mental-Health-Prediction) ·
+[Product Analytics & A/B Testing](https://github.com/Hithesh279/product-analytics-ab-testing) ·
+[Sentiment Analyser](https://github.com/Hithesh279/Sentiment-analyser)
+
+<br/>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Hithesh279)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hitheshmedasani@gmail.com)
+<img alt="How I build systems — 4-layer stack breakdown" src="./assets/stack-breakdown.svg" width="100%"/>
 
-**ALWAYS BUILDING. ALWAYS EXPLORING. ALWAYS LEARNING.**
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A5ACD,100:00D4FF&height=110&section=footer" width="100%"/>
+<br/>
+
+<div align="center">
+
+<img alt="Certifications and activities — AWS Cloud Foundations, IBM GenAI using Watsonx, IBM Machine Learning, MATLAB Onramp, Wadhwani IGNITE 3.4, ECS Expo presenter, and LeetCode Hithesh2795" src="./assets/credentials-card.svg" width="100%"/>
+
+</div>
+
+<br/>
+
+## Architecture Notes
+
+<details>
+<summary><b>1. NeuralSQL v2.0 — Dual-Brain &amp; Edge Inference Pipeline</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  Q["Natural Language Query"] --> R["Router & Schema Binder"]
+  R --> B1["Brain 1: PyTorch AST + Grammar Mask"]
+  B1 --> G{"Complexity / Audit Gate"}
+  G -->|"Simple / Verified"| S["SQLite Sandbox Audit"]
+  G -->|"Complex / Escalate"| B2["Brain 2: Qwen-2.5-Coder (Ollama) / WebLLM"]
+  B2 --> V["Consensus Voting & Self-Repair"]
+  V --> S
+  S --> O["Safe Query Result"]
+```
+
+</details>
+
+<details>
+<summary><b>2. GuardianDrive AI — Real-Time ~30 FPS CPU Safety Pipeline</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  Cam["Live Webcam (30 FPS CPU)"] --> MP["MediaPipe 478-pt Face & Iris"]
+  Cam --> YOLO["YOLOv8 Object Detection"]
+  MP --> F["Blink Suppression & 3D solvePnP"]
+  YOLO --> PF["Passenger Region Filter"]
+  F --> RF["Hybrid Random Forest Risk Engine"]
+  PF --> RF
+  RF --> V["Spoken Voice Co-Pilot"]
+  RF --> SOS["15s Voice Challenge & Auto-SOS"]
+```
+
+</details>
+
+<details>
+<summary><b>3. CheckMate-RL — Dual-Agent Self-Play Training Loop</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  Env["python-chess Environment"] --> W["White: Double Dueling DQN + PER"]
+  Env --> B["Black: PPO-LSTM + Entropy Annealing"]
+  W --> RS["Reward Shaping (Material / Position / Safety)"]
+  B --> RS
+  RS --> Eval["Head-to-Head Tournaments & Stockfish Benchmark"]
+  Eval --> Env
+```
+
+</details>
+
+<details>
+<summary><b>4. E-Commerce Customer Intelligence — Data-to-Decision Flow</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  Ingest["Universal Ingestion & Auto-Templates"] --> NLP["11-Aspect ABSA + NMF Topics"]
+  Ingest --> Rec["4-Strategy Hybrid Recommender"]
+  NLP --> DW["SQLite Star Schema"]
+  Rec --> DW
+  DW --> UI["Streamlit + FastAPI REST + Power BI"]
+```
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<img alt="Hithesh Medasani — Always Building, Always Exploring, Always Learning" src="./assets/footer-card.svg" width="100%"/>
 
 </div>

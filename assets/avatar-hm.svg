@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="HM monogram avatar">
+  <rect x="0" y="0" width="1024" height="1024" fill="#FCEAE3"/>
+  <!-- Outer decorative ring inside GitHub circular crop -->
+  <circle cx="512" cy="512" r="416" fill="#FFF8EE" stroke="#1A1714" stroke-width="26"/>
+  <!-- Hard offset shadow plate -->
+  <circle cx="528" cy="528" r="290" fill="#1A1714"/>
+  <circle cx="508" cy="508" r="290" fill="#FFFFFF" stroke="#1A1714" stroke-width="22"/>
+  <!-- Crisp geometric HM monogram -->
+  <g fill="none" stroke="#1A1714" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 318 394 L 318 622"/>
+    <path d="M 318 508 L 468 508"/>
+    <path d="M 468 394 L 468 622"/>
+    <path d="M 468 394 L 584 552 L 700 394 L 700 622"/>
+  </g>
+  <!-- Signature coral accent dot -->
+  <circle cx="718" cy="296" r="54" fill="#DE6236" stroke="#1A1714" stroke-width="20"/>
+</svg>
