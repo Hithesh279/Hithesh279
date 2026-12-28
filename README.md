@@ -22,9 +22,9 @@
 
 ## About Me
 
-I’m an aspiring **AI/ML Engineer** focused on building practical systems that run outside notebooks — from browser-side **WebAssembly/WebGPU** and offline quantized LLMs to CPU-optimized computer vision.
+I'm an AI/ML enthusiast with hands-on interests in Python development, Machine Learning, Deep Learning, and Data Science. My technical skills include building intelligent applications using PyTorch, TensorFlow, Scikit-learn, OpenCV, and modern AI technologies, along with working knowledge of SQL, databases, and cloud platforms.
 
-Alongside applied AI and full-stack software, I practice **Data Structures &amp; Algorithms** in Python and build projects like **[NeuralSQL](https://neuralsql.hitheshmedasani27.workers.dev)**, **GuardianDrive AI**, and **[PixelCraft](https://pixel-craft-wallpaper-studio.vercel.app/)**.
+My focus extends to Generative AI, Large Language Models (LLMs), RAG, AI Agents, and automation. I also work with FastAPI, React, Docker, AWS, and modern development tools to build scalable, efficient, and practical applications. I enjoy exploring emerging technologies and turning innovative ideas into working projects.
 
 ---
 
