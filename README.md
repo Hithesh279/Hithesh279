@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/hitheshmedasani"><img src="https://img.shields.io/badge/LinkedIn-2F75C4?style=for-the-badge&logo=linkedin&logoColor=FFF8EE" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/hitheshmedasani"><img src="https://img.shields.io/badge/LinkedIn-2F75C4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGRjhFRSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn"/></a>
   &nbsp;
   <a href="mailto:hitheshmedasani27@gmail.com"><img src="https://img.shields.io/badge/Email-DE6236?style=for-the-badge&logo=gmail&logoColor=FFF8EE" alt="Email"/></a>
   &nbsp;
@@ -38,7 +38,7 @@ Alongside applied AI and full-stack software, I practice **Data Structures &amp;
 ![Java](https://img.shields.io/badge/Java-DE6236?style=for-the-badge&logo=openjdk&logoColor=FFF8EE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-D99326?style=for-the-badge&logo=javascript&logoColor=1A1714)
 ![HTML5](https://img.shields.io/badge/HTML5-E05A2B?style=for-the-badge&logo=html5&logoColor=FFF8EE)
-![CSS3](https://img.shields.io/badge/CSS3-2F75C4?style=for-the-badge&logo=css3&logoColor=FFF8EE)
+![CSS3](https://img.shields.io/badge/CSS3-2F75C4?style=for-the-badge&logo=css&logoColor=FFF8EE)
 
 </details>
 
@@ -74,7 +74,7 @@ Alongside applied AI and full-stack software, I practice **Data Structures &amp;
 ![React](https://img.shields.io/badge/React-1A1714?style=for-the-badge&logo=react&logoColor=FFF8EE)
 ![Streamlit](https://img.shields.io/badge/Streamlit-DE6236?style=for-the-badge&logo=streamlit&logoColor=FFF8EE)
 ![Docker](https://img.shields.io/badge/Docker-2F75C4?style=for-the-badge&logo=docker&logoColor=FFF8EE)
-![AWS](https://img.shields.io/badge/AWS-D99326?style=for-the-badge&logo=amazonwebservices&logoColor=1A1714)
+![AWS](https://img.shields.io/badge/AWS-D99326?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUExNzE0IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTcuNSAxOUg5YTcgNyAwIDEgMSA2LjcxLTloMS43OWE0LjUgNC41IDAgMSAxIDAgOVoiLz48L3N2Zz4%3D)
 
 </details>
 
