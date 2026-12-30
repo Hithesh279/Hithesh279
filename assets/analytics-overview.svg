@@ -13,7 +13,7 @@
 
   <line x1="34" y1="112" x2="358" y2="112" stroke="#D9C5BC" stroke-width="1"/>
   <text x="34" y="133" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="12" font-weight="700" fill="#1A1714">14 public repos  ·  2 live apps + .exe</text>
-  <text x="34" y="153" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.4" fill="#655E56">streak 1d · best 2d · updated 2026-12-29</text>
+  <text x="34" y="153" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.4" fill="#655E56">streak 0d · best 2d · updated 2026-12-30</text>
 
   <!-- Right white inset bar chart -->
   <rect x="394" y="19" width="400" height="154" rx="12" fill="#FFFFFF" stroke="#1A1714" stroke-width="1.6"/>
